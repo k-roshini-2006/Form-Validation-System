@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div class="container">
+    <form id="registerForm">
+      <h2>Registration Form</h2>
+
+
+      <input type="text" id="fname" placeholder="First name">
+      <small class="error" id="fnameError"></small>
+
+
+      <input type="text" id="lname" placeholder="Last name">
+      <small class="error" id="lnameError"></small>
+
+
+      <input type="text" id="email" placeholder="Email">
+      <small class="error" id="emailError"></small>
+
+
+      <input type="password" id="password" placeholder="Password">
+      <small class="error" id="passwordError"></small>
+
+
+      <div class="checkbox">
+        <input type="checkbox" id="agree">
+        <label for="agree">I agree to the terms and conditions</label>
+      </div>
+      <small class="error" id="agreeError"></small>
+
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
